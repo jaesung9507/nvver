@@ -68,7 +68,7 @@ func (c *Client) GetCutsToken(contentID string) (string, error) {
 }
 
 func (c *Client) GetCutsInfo(contentID string) (*CutsInfo, error) {
-	apiURL := fmt.Sprintf("https://comic.naver.com/cuts/api/community/v2/post/%s?displayBlindCommentAsService=false", contentID)
+	apiURL := fmt.Sprintf("https://comic.naver.com/cuts/api/community/v3/post/%s?displayBlindCommentAsService=false", contentID)
 	req, err := http.NewRequest(http.MethodGet, apiURL, nil)
 	if err != nil {
 		return nil, fmt.Errorf("failed to new request: %w", err)
